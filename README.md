@@ -14,7 +14,7 @@ PawMart is a full-stack, multi-vendor pet e-commerce marketplace and care servic
 | Member | Name & Student ID | Core Module & Responsibilities |
 | :--- | :--- | :--- |
 | **Member 1** | **F.F. Fasmina** (`ITBIN-2211-0116`) | **Authentication, JWT Security & Brevo Email OTP Delivery** |
-| **Member 2** | **S.F. Saheela** (`ITBIN-2211-0116`) | **Product Catalog, Search Indexing & Species Filtering** |
+| **Member 2** | **S.F. Saheela** (`ITBIN-2211-0274`) | **Product Catalog, Search Indexing & Species Filtering** |
 | **Member 3** | **S.M. Sukry** (`ITBIN-2211-0297`) | **Shopping Cart, Smart Auto-Reorder & Order Management** |
 | **Member 4** | **M.S. Labeeba** (`ITBIN-2211-0215`) | **Platform Admin Console, Delivery GPS Tracking & Reviews** |
 
